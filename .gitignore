@@ -1,0 +1,5 @@
+_src/raw/
+_src/*.log
+_src/prompts.json
+__pycache__/
+.DS_Store
