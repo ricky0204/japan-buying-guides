@@ -57,3 +57,10 @@ footer{background:#0b0b12;color:#fff;padding:40px var(--gx);font-size:15px}foote
 .read .mid{display:flow-root;margin:30px 0 44px}
 
 .shops{list-style:none!important;padding:0!important;max-width:none!important}.shops li{border-top:3px solid currentColor;padding:18px 0 10px;margin:0!important}.shops p{margin-bottom:8px!important}.shops .sh{display:inline-block;padding:10px 0;font-weight:800;color:inherit}
+
+/* 写真を多く使う見せ方 */
+.fg{margin:6px 0 24px;max-width:520px}.fg img{aspect-ratio:3/2;object-fit:cover;border-radius:min(var(--r),14px)}.fg figcaption{font-size:15px;margin-top:8px}
+@media(min-width:1080px){body:not(.h3p):not(.h5p):not(.h7p):not(.h8p) .fg{float:right;clear:right;width:min(32%,400px);margin:4px 0 28px 32px}}
+.read .ti{width:132px;border-radius:min(var(--r),10px);margin-bottom:8px}.posts img{aspect-ratio:3/2;object-fit:cover;border-radius:min(var(--r),14px);margin-bottom:10px}.posts li a{display:block!important;text-decoration:none}.posts li a:hover{text-decoration:underline}.posts li{max-width:420px}
+.y2 tbody img{width:min(220px,40vw);margin-bottom:12px}.fold details img{max-width:420px}.blocks img{max-width:560px}dl.wp>div{grid-template-columns:3fr 4fr 5fr;align-items:center}dl.wp img{margin:0}dl.wp dt{font-size:calc(clamp(26px,3vw,42px)*var(--fs))}
+@media(max-width:720px){dl.wp>div{grid-template-columns:minmax(0,1fr)}.read .ti{width:96px}}
