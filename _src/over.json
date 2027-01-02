@@ -257,5 +257,235 @@
     "url": "https://en.thebecos.com/pages/shipping-policy"
    }
   ]
+ },
+ "donabe-guide": {
+  "title": "Donabe Size Guide: Which Japanese Clay Pot Fits Your Stove",
+  "desc": "Choose a Japanese donabe clay pot by stove and size: gas or induction, diameters in cm and inches, and what to check before ordering from abroad.",
+  "gtitle": "How to Season a Donabe, and What to Check Before Buying",
+  "gdesc": "How to season a donabe with cooked rice, plus stove, size, diameter, IH label and shipping checks before you order a Japanese clay pot from abroad.",
+  "answer": "To season a new donabe, dry it fully, add a bowl of cooked rice, fill it with water to about 80 percent, cook on low heat until thick, then leave it to cool for more than an hour before cleaning. Check the maker's instructions first, because some pots need a different method or none.",
+  "sections": [
+   {
+    "h": "First, match the pot to your stove",
+    "p": [
+     "A donabe is a Japanese clay cooking pot. Before you choose a size or glaze, check which heat source it is made for."
+    ],
+    "list": [
+     "Gas: choose a standard donabe that the maker approves for an open flame.",
+     "Induction: choose only a pot sold as induction compatible. IH is the Japanese term for induction heating. Nagatani-en, an Iga pottery maker, says its standard donabe do not work on induction.",
+     "Electric coil or ceramic hob: do not assume that gas or induction approval covers it. Ask for written confirmation for your type of hob.",
+     "Japanese labels: an SG safety mark shown with IH or CH-IH indicates a pot certified for induction."
+    ]
+   },
+   {
+    "h": "Which size to order",
+    "p": [
+     "Japanese shops often use a size number called go (号). A bigger number means a bigger pot. The table shows one retailer's figures for Hana Mishima, a common Banko ware design from Ginpo. Banko is a Japanese pottery style. Other pots differ, so compare diameter and capacity, not just the number.",
+     "For two or three people, start with size 8. For one person, choose size 6. Sellers' serving estimates vary widely, so let capacity guide you. If you are between sizes for table hot pot, check that the larger one fits your burner and cupboard.",
+     "In this listing, only sizes 8 and 9 are marked for induction as well as flame. Sizes 6, 7 and 10 are marked for flame only. Another shop sells sizes 8, 9 and 10 in induction versions with a removable heating plate. Check the exact model you order, not just the design name."
+    ],
+    "table": {
+     "head": [
+      "Size",
+      "Inner diameter",
+      "Width with handles",
+      "Capacity"
+     ],
+     "rows": [
+      [
+       "6",
+       "19 cm (7.5 in)",
+       "21 cm (8.3 in)",
+       "900 ml"
+      ],
+      [
+       "7",
+       "22 cm (8.7 in)",
+       "24.5 cm (9.6 in)",
+       "1,500 ml"
+      ],
+      [
+       "8",
+       "25 cm (9.8 in)",
+       "27.5 cm (10.8 in)",
+       "2,200 ml"
+      ],
+      [
+       "9",
+       "28 cm (11 in)",
+       "31.5 cm (12.4 in)",
+       "3,200 ml"
+      ],
+      [
+       "10",
+       "31 cm (12.2 in)",
+       "34 cm (13.4 in)",
+       "4,000 ml"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "What to ask before ordering from abroad",
+    "p": [
+     "Ask the shop these questions and keep the answers. Weight matters for shipping and lifting, so ask for it if the listing does not show it.",
+     "Some makers do not sell abroad directly. Nagatani-en says that in principle it does not ship outside Japan, and directs buyers to retailers."
+    ],
+    "list": [
+     "Which heat sources is this exact model approved for?",
+     "For induction: does it suit my hob model and voltage, and what base diameter touches the glass?",
+     "What are the inner diameter, total width, height and capacity?",
+     "What is the packed weight, and what will shipping and import charges be?",
+     "What happens if the pot or lid arrives cracked?",
+     "Is a removable induction plate included, if the design needs one?"
+    ]
+   },
+   {
+    "h": "Mistakes that change which pot you should buy",
+    "p": [
+     "Buying an induction model for every job can disappoint. Nagatani-en says its IH donabe must not be heated empty, and does not recommend them for cooking rice. If you want rice or dry heating, check those uses before ordering.",
+     "A metal diffuser plate can let some non-induction pots work on an induction hob. It is not suitable for every base shape. Check both the pot and hob instructions first.",
+     "For food safety, buy from a named maker through a seller who can confirm the pot is meant for cooking. Be careful with antiques, damaged pieces and unknown makers. The US Food and Drug Administration warns that some pottery can release lead into food, and that a lead free label is not always reliable."
+    ]
+   },
+   {
+    "h": "Seasoning in brief",
+    "p": [
+     "Seasoning is called medome (目止め). The starch from rice helps to seal the fine pores in the clay. These steps follow Nagatani-en's method."
+    ],
+    "list": [
+     "Rinse the pot, wipe it, and dry it upside down until completely dry. Do not use detergent before seasoning.",
+     "Add a bowl of cooked rice and fill with water to about 80 percent.",
+     "Mix, bring to the boil on low heat, and cook until the porridge is thick.",
+     "Turn off the heat and leave it to cool for more than an hour. Then empty it, rinse with cold water and dry it."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "name": "Nagatani-en (Iga-mono): frequently asked questions",
+    "url": "https://igamono.co.jp/en/faqs"
+   },
+   {
+    "name": "Tiger Corporation: earthenware pots and induction cooktops",
+    "url": "https://www.tiger-corporation.com/en/aus/magazine/weekly-tips/takitate50-21/"
+   },
+   {
+    "name": "Rakuten retailer listing: Ginpo Hana Mishima sizes (Japanese)",
+    "url": "https://item.rakuten.co.jp/cheeky/u007769/"
+   },
+   {
+    "name": "Sanwaya: Ginpo Hana Mishima size 8 induction model (Japanese)",
+    "url": "https://www.sanwaya.jp/view/item/000000003001"
+   }
+  ]
+ },
+ "matcha-set-guide": {
+  "title": "Matcha Sets: What You Need to Make Matcha and Which to Buy",
+  "desc": "Compare matcha sets before you order from Japan: the tools you need, what can wait, whisk and bowl origin, whether matcha is included and breakage cover.",
+  "gtitle": "How to Whisk Matcha Without Lumps: Which Set to Buy",
+  "gdesc": "How to whisk matcha without lumps, and which set to buy: the essential tools, home substitutes, whisk origin and what to check before ordering.",
+  "answer": "Sift 2 g (about 1 level teaspoon) of matcha into a wide bowl, add 60 ml (2 fl oz) of water at 80°C (176°F), and whisk briskly for about 15 seconds. A bamboo whisk helps make fine foam, and sifting before you add water breaks up clumps.",
+  "sections": [
+   {
+    "h": "What to buy first, and what can wait",
+    "p": [
+     "Buy a set if you want to drink matcha as a foamy tea and do not yet own a whisk. Start with a chasen (bamboo tea whisk). For the other tools, you may already have something that works."
+    ],
+    "table": {
+     "head": [
+      "Tool",
+      "When to buy",
+      "At home instead"
+     ],
+     "rows": [
+      [
+       "Chasen, the whisk",
+       "First",
+       "Other tools may not make foam as fine"
+      ],
+      [
+       "Chawan, a tea bowl",
+       "First, if you have no wide bowl",
+       "A wide, food-safe bowl with a smooth inside"
+      ],
+      [
+       "Fine strainer",
+       "First, if you have none",
+       "A small kitchen sieve"
+      ],
+      [
+       "Chashaku, a bamboo scoop",
+       "Later",
+       "A teaspoon: 1 level spoon is about 2 g"
+      ],
+      [
+       "Whisk stand",
+       "Later",
+       "Stand the whisk upright in an airy place"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Which whisk to choose",
+    "p": [
+     "Tines are the fine bamboo prongs. The number on a label is only a rough guide.",
+     "Choose about 64 to 72 tines, often called kazuho, for an all-round whisk. Choose more tines if you mainly drink usucha (thin, foamy tea) and want foam more easily. Choose a sturdy whisk with about 32 to 48 tines only if you mainly make koicha (thick tea, kneaded rather than frothed).",
+     "Some whisks are made of resin, a type of plastic, including some from Japan. Check the material if you want bamboo."
+    ]
+   },
+   {
+    "h": "Made in Japan or not: how to check",
+    "p": [
+     "Takayama, in Ikoma City, Nara Prefecture, is the best-known home of Japanese tea whisks. Takayama chasen have been a nationally designated traditional craft since 1975.",
+     "You may not be able to judge origin from a photo or a tine count. According to one specialist tea shop, some Chinese whisks are made by people trained by Takayama craftspeople. If origin matters to you, look for a seller who states where the whisk was made and can name the maker or workshop.",
+     "Check each item separately. A set sold by a Japanese shop, or with a Japanese name, may not tell you where both the whisk and bowl were made."
+    ]
+   },
+   {
+    "h": "Questions to ask before ordering from abroad",
+    "p": [
+     "Sets differ a lot. For example, one Japanese shop has listed a starter set with a bowl, resin whisk, stand, strainer, 1 g measure and 50 g of matcha. At 2 g a bowl, 50 g makes about 25 bowls. Other sets may contain no tea at all."
+    ],
+    "list": [
+     "Is matcha included? How many grams, and what is its best-before date?",
+     "Is the whisk bamboo or resin? Where was it made?",
+     "Where was the bowl made? What are its width and capacity?",
+     "Is the bowl sold for food and drink use?",
+     "If the bowl arrives broken, will you replace it or refund me? What photos do you need, and by what date?",
+     "What are the shipping cost and any import duties or taxes to my country?"
+    ]
+   },
+   {
+    "h": "Check the bowl, and avoid common mistakes",
+    "p": [
+     "Some pottery glazes can release lead. Take extra care with antiques, damaged pieces, unknown makers and bright red, orange or yellow decoration. Never drink from a piece marked as not for food use. The US Food and Drug Administration notes that home swab tests are available and that washing does not remove lead. If a test shows lead, do not use the piece for food or drink. If you cannot confirm that a bowl is food safe, use another one, especially for children."
+    ],
+    "list": [
+     "Do not press the whisk hard into the bowl, particularly on a rough glaze.",
+     "Do not use a dry whisk. A quick swish in hot water softens the tines.",
+     "Do not dry the whisk in a closed box or cupboard. This can lead to mould."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "name": "Kougei Japan (traditional crafts association): Takayama Chasen",
+    "url": "https://kougeihin.jp/en/craft/0625/"
+   },
+   {
+    "name": "Ippodo Tea: Basic Usucha (Matcha)",
+    "url": "https://global.ippodo-tea.co.jp/blogs/tea-recipe/basic-usucha-matcha"
+   },
+   {
+    "name": "Tezumi: A Guide to Chasen",
+    "url": "https://www.tezumi.com/blogs/tezumi-insights/a-guide-to-chasen"
+   },
+   {
+    "name": "Sazen Tea: Matcha Starter Set",
+    "url": "https://sazentea.com/en/products/p787-matcha-starter-set.html"
+   }
+  ]
  }
 }
