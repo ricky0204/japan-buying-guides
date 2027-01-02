@@ -1,0 +1,261 @@
+{
+ "japanese-whetstones": {
+  "title": "Japanese Whetstones: Which Grit Do You Need? Start at 1000",
+  "desc": "Find the right Japanese whetstone for your knife. Choose coarse, medium or finishing grit by the knife's condition, with simple care tips.",
+  "gtitle": "How to Choose Whetstone Grit: Start With 1000",
+  "gdesc": "How to choose whetstone grit: buy one medium stone around 1000 first. See a grit table by knife condition, stone sizes and common buying mistakes.",
+  "answer": "For most beginners, one medium whetstone around 1000 grit is the right first buy, because it restores a dull kitchen knife to a good working edge. Add a coarse stone of about 220 to 400 grit only for chips or a blade that has become too thick, and a finishing stone of 3000 grit or higher only when you want a finer edge.",
+  "sections": [
+   {
+    "h": "Which whetstone should a beginner buy?",
+    "p": [
+     "Buy one medium stone marked 1000, from a named maker. It suits a knife that is dull but not chipped.",
+     "For easy use, choose a splash-and-go stone about 20.5 cm long and 5 to 7.5 cm wide. You wet the surface and start. Choose a soaking stone if you want a softer stone, often at a lower cost, and do not mind a wait of about 5 to 10 minutes."
+    ]
+   },
+   {
+    "h": "Whetstone grit by knife condition",
+    "p": [
+     "Look for chips in good light, then slice a sheet of paper. If the blade catches, that part of the edge needs work. Never run a finger along the edge."
+    ],
+    "table": {
+     "head": [
+      "Knife condition",
+      "Grit to use",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "Dull, no chips",
+       "About 1000",
+       "Use the medium stone alone"
+      ],
+      [
+       "Visible chips",
+       "About 220 to 400",
+       "Remove the chips, then go to 1000"
+      ],
+      [
+       "Thick behind the edge, splits food instead of slicing",
+       "About 400",
+       "Thin the blade, or ask a professional sharpener"
+      ],
+      [
+       "Sharp, but you want a finer edge",
+       "About 3000",
+       "Use it after the 1000 stone"
+      ],
+      [
+       "Single-bevel knife, sharpened mainly on one side",
+       "1000, then about 4000 for stainless or 8000 for carbon steel",
+       "Learn to lay the slightly hollow back flat on the stone before you start"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "When is a coarse or finishing stone worth buying?",
+    "p": [
+     "Buy a coarse stone when you have a real repair job. It is made for fixing chips and reshaping a blade, so it is a poor choice for weekly care. If you have one small chip and no experience, a sharpening service may be the safer choice.",
+     "Buy a finishing stone when your 1000 stone already gives you an even, sharp edge. It refines a sharp edge. It does not rescue a blunt one. Around 3000 is a sensible second step, as 8000 is a large jump from 1000.",
+     "A medium stone alone has a limit. After many sharpenings the blade gets thicker near the edge and cuts less well. That is the time to think about thinning on a coarse stone."
+    ]
+   },
+   {
+    "h": "How to compare size, thickness and material",
+    "p": [
+     "Check the measurements, not only the photo. Sizes may be listed in millimetres, and they vary a little between makers."
+    ],
+    "list": [
+     "Small: about 20.5 x 5 x 2.5 cm. Enough for a beginner.",
+     "Large: about 20.5 x 7.5 x 5 cm. Better for large or wide blades.",
+     "Thickness: ask how much is abrasive. Shapton Glass stones are about 1 cm thick, but only about 0.5 cm of that is sharpening layer.",
+     "Vitrified stone: bonded with clay and similar minerals, and fired above 1000°C. It is porous, suits coarse grits and usually needs a soak of about 5 to 10 minutes.",
+     "Resinoid or magnesia stone: bonded with resin or magnesia cement. It absorbs little water. Splash it, but do not soak it, as soaking weakens the bond and can crack the stone.",
+     "Steel: VG-10 and carbon steel sharpen easily on an ordinary water stone. Very hard powder steels such as ZDP-189 can be slow and may suit a diamond plate better, so ask the shop."
+    ]
+   },
+   {
+    "h": "Common buying mistakes and what to ask the shop",
+    "p": [
+     "A common mistake is buying a full set of stones at once. These points matter more than a high number."
+    ],
+    "list": [
+     "Do not start with 8000. It polishes an edge that is already sharp, so it is the wrong first stone for a dull knife.",
+     "Do not trust the number alone. Some stones marked 1000 cut more like 600. Staying with one maker makes the steps easier to judge.",
+     "Do not forget flattening. Draw a pencil grid on the dry stone, then rub it with the flattener as its maker directs. Marks left in the middle show a hollow.",
+     "Do not soak every stone. Long soaking can damage some splash-and-go types.",
+     "Do not dry or store a stone in direct sun, as it can crack. Wipe it and let it dry fully before you put it away, because trapped moisture can also lead to cracks.",
+     "Ask the shop: What are the size and abrasive thickness in millimetres? Does it need soaking, and for how long? Is a base or flattening stone included? Are there English instructions?",
+     "Set the stone on a non-slip mat or holder. Keep the knife and wet stone out of children's reach, and wash the blade before it touches food."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "name": "Sakai Ichimonji Mitsuhide: How to choose a whetstone",
+    "url": "https://global.ichimonji.co.jp/blogs/knife-guide/how-to-choose-a-whetstone-sharpening-stone"
+   },
+   {
+    "name": "Sakai Ichimonji Mitsuhide: Whetstone care",
+    "url": "https://global.ichimonji.co.jp/blogs/maintenance/whetstone-care"
+   },
+   {
+    "name": "Knives and Stones: Which whetstone and grit should I buy?",
+    "url": "https://www.knivesandstones.com.au/pages/care/which-whetstone-grit"
+   },
+   {
+    "name": "Knives and Stones: Best whetstone for beginners",
+    "url": "https://www.knivesandstones.com.au/pages/best-whetstone-for-beginners"
+   },
+   {
+    "name": "Knives and Stones: How to sharpen a Japanese knife on a whetstone",
+    "url": "https://www.knivesandstones.com.au/pages/care/sharpen-on-a-whetstone"
+   }
+  ]
+ },
+ "hina-dolls": {
+  "title": "Hina Dolls: Small Sets for Girls’ Day and Small Homes",
+  "desc": "Choose hina dolls for a small home. Compare kimekomi pairs, case sets and costumed pairs by depth, then order in time for Girls’ Day on 3 March.",
+  "gtitle": "When Do You Display Hina Dolls? Dates, Sets and Storage",
+  "gdesc": "Display hina dolls from early to mid February until 3 March. See a simple timeline, when to order from abroad, small set sizes and storage steps.",
+  "answer": "Hina dolls are usually displayed from around early to mid February until Girls’ Day on 3 March, then packed away on a fine, dry day between 3 March and early April. There is no fixed rule, and customs vary by region and family.",
+  "sections": [
+   {
+    "h": "A simple timeline for hina dolls",
+    "p": [
+     "Many families put hina dolls out from about 4 February, the traditional start of spring, and enjoy them until 3 March. Doll maker Yoshitoku suggests setting up two to three weeks before the day, by mid February. Some families start in early January.",
+     "If you are late, try to finish at least one week before 3 March. Setting up the night before is traditionally avoided."
+    ],
+    "table": {
+     "head": [
+      "When",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "December",
+       "Measure your space and compare sets."
+      ],
+      [
+       "Early January",
+       "Order, especially from abroad."
+      ],
+      [
+       "About 4 February to mid February",
+       "Set up the dolls."
+      ],
+      [
+       "3 March",
+       "Celebrate Girls’ Day."
+      ],
+      [
+       "3 March to early April",
+       "Pack away on a fine, dry day."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "When to order from abroad",
+    "p": [
+     "Order by early January if you can, and aim for delivery by early February. The Japan Doll Association gives early January to mid February as the buying season, and one week before 3 March as the latest point. From abroad, you also need time for shipping and customs.",
+     "As one example, BECOS sends all orders by airmail and says delivery typically takes 1 to 3 weeks. Its policy lists standard shipping at 6 to 12 business days and premium express at 2 to 5 business days. Some back-ordered items are marked with a wait of one month or more. Oversized items cost extra to ship. Check the current policy before you pay.",
+     "Ask the shop these questions:"
+    ],
+    "list": [
+     "Is the set in stock, and when will it leave Japan?",
+     "What are the width, depth and height in cm, including the base and screen?",
+     "Are the stand, screen, case and storage box included?",
+     "Will I pay import duty at checkout, or duty and a carrier fee on delivery?",
+     "What should I do if a part arrives broken or missing?"
+    ]
+   },
+   {
+    "h": "Which small sets suit a small home?",
+    "p": [
+     "Choose by depth first. The figures below are one Japanese doll shop’s general guide, and the kimekomi and case figures mainly describe its own range. Always check the exact size of your set.",
+     "Kimekomi dolls have a moulded body of paulownia wood powder and wheat starch paste, with cloth tucked into grooves. Costumed dolls usually have a straw body dressed in clothing.",
+     "To judge a set, start with the faces. Ask for a close photo of each one and choose the expression you like most. Then look at the tailoring and colours of the costume.",
+     "Use the shop link to compare your measurements with the hina dolls listed at BECOS."
+    ],
+    "table": {
+     "head": [
+      "Type",
+      "Typical depth",
+      "Choose it if"
+     ],
+     "rows": [
+      [
+       "Kimekomi pair",
+       "About 20 cm with base",
+       "You have a narrow shelf and like a compact, sculpted shape."
+      ],
+      [
+       "Small case set",
+       "Often 25 cm or less",
+       "You want quick set-up and a cover that helps keep children and pets from touching the dolls."
+      ],
+      [
+       "Costumed pair",
+       "About 35 to 40 cm with base",
+       "You have a deep cabinet and love dressed costumes."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "How to pack and store hina dolls",
+    "p": [
+     "Pack the dolls on a clear, dry day. Take a photo of the display first, so next year’s set-up is easy. Wear thin gloves, or hold the dolls with a clean cloth or paper."
+    ],
+    "list": [
+     "Air the dolls briefly, then remove dust with a feather duster.",
+     "Use a soft, well-washed small paintbrush on collars, cuffs and hems.",
+     "Cover each face with soft white tissue, then wrap the whole doll.",
+     "On costumed dolls, put tissue inside the sleeves to keep their shape.",
+     "Count the small parts and keep them together in one small box.",
+     "Fill gaps in the storage box with loosely crumpled paper.",
+     "Add one type of moth repellent made for dolls. Do not mix products.",
+     "Store the box on a high cupboard shelf, in a place that is neither damp nor very dry. If possible, air the dolls in the shade once each autumn."
+    ]
+   },
+   {
+    "h": "Mistakes to avoid",
+    "p": [
+     "Light, heat, damp and bare fingers can all harm a set."
+    ],
+    "list": [
+     "Do not display dolls in direct sun. It fades and discolours the costumes.",
+     "Keep them away from heaters and stoves.",
+     "Do not touch faces, hands or metal parts with bare fingers. Skin oil can leave marks and cause rust.",
+     "Do not use clothes moth repellent or drying packets in place of doll repellent.",
+     "Keep swords, fans and other tiny parts away from babies and young children. A display set is decoration, not a toy.",
+     "Keep moth repellent out of reach of children and pets, and follow the label."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "name": "Japan Doll Association: Hina dolls and the Peach Festival",
+    "url": "https://www.ningyo-kyokai.or.jp/sekku/momo/"
+   },
+   {
+    "name": "Yoshitoku (doll maker): Hina doll questions and answers",
+    "url": "https://www.yoshitoku.co.jp/faq"
+   },
+   {
+    "name": "Yoshitoku (doll maker): How to display and store festival dolls",
+    "url": "https://www.yoshitoku.co.jp/about/a_care"
+   },
+   {
+    "name": "Ningyoya Honpo (doll shop): Hina sets for shallow spaces",
+    "url": "https://www.rakuten.co.jp/0250ya/contents/entrance_25cm_depth/"
+   },
+   {
+    "name": "BECOS: Shipping policy",
+    "url": "https://en.thebecos.com/pages/shipping-policy"
+   }
+  ]
+ }
+}
