@@ -9,5 +9,5 @@ const once={},one=e=>{if(!once[e]){once[e]=1;send(e)}};
 one('view');
 let s=0;const t=setInterval(()=>{if(!document.hidden&&++s>=30){clearInterval(t);one('stay')}},1000);
 addEventListener('scroll',()=>{if(scrollY+innerHeight>document.documentElement.scrollHeight*.75)one('read')},{passive:true});
-addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a.go[rel*=noopener]');if(a)one('shop');else if(e.target.closest&&e.target.closest('#find button'))one('find')},true);
+addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a.go[rel*=noopener],a.sh');if(a)one('shop');else if(e.target.closest&&e.target.closest('#find button'))one('find')},true);
 addEventListener('change',e=>{if(e.target.closest&&e.target.closest('#find'))one('find')},true)})();

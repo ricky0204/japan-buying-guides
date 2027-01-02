@@ -55,3 +55,5 @@ footer{background:#0b0b12;color:#fff;padding:40px var(--gx);font-size:15px}foote
 .crumb{font-size:15px!important;margin:0 0 14px!important}.crumb a{padding:10px 0}.read ul{list-style:disc;padding-left:1.15em;margin:0 0 28px;max-width:62ch}.read li{margin-bottom:8px}.read h3{font-size:calc(23px*var(--fs));margin:0 0 8px}.read h3+p{margin-bottom:22px}.read img.in{max-width:520px;margin:4px 0 18px;border-radius:min(var(--r),14px)}.src{font-size:16px}.read a:not(.go),.posts a{overflow-wrap:anywhere}.nx{margin-top:26px;line-height:2.4}.posts{border-top:3px solid}.posts ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:26px 40px}.posts li a{font-size:21px;font-weight:700;line-height:1.3;display:inline-block;padding:6px 0}.posts p{margin:4px 0 0}
 
 .read .mid{display:flow-root;margin:30px 0 44px}
+
+.shops{list-style:none!important;padding:0!important;max-width:none!important}.shops li{border-top:3px solid currentColor;padding:18px 0 10px;margin:0!important}.shops p{margin-bottom:8px!important}.shops .sh{display:inline-block;padding:10px 0;font-weight:800;color:inherit}

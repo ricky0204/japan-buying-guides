@@ -1,0 +1,205 @@
+{
+ "site": "buy-from-japan",
+ "slug": "best-japanese-online-stores-that-ship-worldwide",
+ "date": "2027-01-02",
+ "title": "Best Japanese Online Stores That Ship Worldwide, by Need",
+ "desc": "Six shops compared for buyers outside Japan: who each one suits, where it ships, who pays the duty, and when a proxy or forwarder is worth it.",
+ "answer": "For most shoppers, Japanese Taste is the best start for food, beauty and home goods, Musubi Kiln for tableware, CDJapan for music and anime, and Japanese Chef's Knife for knives. If a shop does not ship abroad, use Buyee to buy for you or tenso to forward your parcel, after checking that your item is allowed.",
+ "sections": [
+  {
+   "h": "Which type of shop fits you?",
+   "p": [
+    "Japanese Taste suits mixed baskets, Musubi Kiln suits tableware, CDJapan suits music and anime, and Japanese Chef's Knife suits kitchen blades. Buyee and tenso are for items those shops do not sell.",
+    "Start with a shop that sends parcels abroad itself. You pay one seller, and one seller handles any problem. Move to a proxy or forwarder only when the item is sold solely inside Japan."
+   ],
+   "list": [
+    "Choose a general export shop if you want snacks, skincare and kitchen tools in one order.",
+    "Choose a specialist if size, steel, glaze or edition matters.",
+    "Choose a proxy if the seller will not accept your card or address. It buys the item for you, then posts it.",
+    "Choose a forwarder if you can pay the Japanese shop yourself. It gives you a Japanese address and sends the parcel on."
+   ]
+  },
+  {
+   "h": "How do the six shops compare?",
+   "p": [
+    "The biggest difference is often who pays import charges, and when. Delivered Duty Paid (DDP) means duty is settled before delivery. Delivered Duty Unpaid (DDU) means the carrier asks you for it.",
+    "Amazon Japan is not ranked, because we could not open its current shipping page when writing."
+   ],
+   "table": {
+    "head": [
+     "Shop",
+     "Type",
+     "Import charges",
+     "Main drawback"
+    ],
+    "rows": [
+     [
+      "Japanese Taste",
+      "General export shop",
+      "Usually unpaid; the US, UK and Canada vary by checkout",
+      "Food is final sale unless faulty or damaged"
+     ],
+     [
+      "Musubi Kiln",
+      "Tableware specialist",
+      "Prepaid for the US, UK, Canada and EU",
+      "Shipping is costly on small orders"
+     ],
+     [
+      "CDJapan",
+      "Media and hobby shop",
+      "Depends on country and carrier",
+      "No returns on books, clothing or beauty items"
+     ],
+     [
+      "Japanese Chef's Knife",
+      "Knife specialist",
+      "Prepaid for the US, unpaid for the EU",
+      "No duty terms for the UK, Canada or Australia on its shipping page"
+     ],
+     [
+      "Buyee",
+      "Proxy",
+      "Prepaid for the US",
+      "Usually two bills: item first, shipping later"
+     ],
+     [
+      "tenso",
+      "Forwarder",
+      "Prepaid for the US; elsewhere the recipient normally pays",
+      "Many product types cannot go to the US"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "What will the order really cost?",
+   "p": [
+    "Add five things: the item, postage inside Japan, service fees, international shipping and import charges. A direct shop normally removes the second and third.",
+    "Here is a forwarding example. At the time of writing, tenso charges 200 yen to combine parcels, plus 300 yen for each parcel after the first. Its handling fee is 1,820 yen for a package of up to 5 kg (11 lb). Three parcels combined into one 5 kg box therefore cost 2,620 yen in fees, before international postage.",
+    "Box size matters too. For DHL and ECMS, tenso multiplies length, width and height in cm, then divides by 5,000. A box of 40 x 30 x 20 cm (about 16 x 12 x 8 in) counts as 4.8 kg, even if the contents are lighter. For bulky, light items, compare EMS, a postal service that tenso charges by actual weight. At the time of writing, tenso cannot use EMS for the US or Germany."
+   ]
+  },
+  {
+   "h": "How much import tax should you expect?",
+   "p": [
+    "Rules depend on where you live, and they have changed recently. Check your customs authority before a large order."
+   ],
+   "list": [
+    "United States: the exemption for goods worth 800 US dollars or less is suspended. Small parcels can now be charged duty.",
+    "Great Britain: for goods worth 135 pounds or less, the seller has usually included VAT and no customs duty is due, except on goods such as alcohol and tobacco. Above that, import VAT applies and duty depends on the goods.",
+    "European Union: goods worth up to 150 euros carry a 3 euro duty per type of item. Since 1 November 2026 there is also a 2 euro handling fee per item declared. Five T-shirts count once for the duty. T-shirts plus a watch count twice. VAT is separate.",
+    "Elsewhere: look for the words DDP or DDU on the shop's shipping page. If you see neither, ask before you pay."
+   ]
+  },
+  {
+   "h": "How can you spot a fake Japanese shop?",
+   "p": [
+    "Japan's National Police Agency warns that fake shops can rank high in search results and appear in social media adverts. Type the brand's known address yourself, or follow the link from the maker's official site.",
+    "Leave the site if you see any of these signs."
+   ],
+   "list": [
+    "Prices far below normal, with pressure to buy today.",
+    "Only one way to pay, or a sudden switch to bank transfer during checkout.",
+    "A company address that is false or has nothing to do with the business.",
+    "Email as the only contact, with no phone number.",
+    "A strange web address or unnatural wording."
+   ]
+  },
+  {
+   "h": "What should you check before you pay?",
+   "p": [
+    "Ask one test question first: can I get this from a direct shop? If yes, compare that checkout total with the full proxy total, not with the Japanese shelf price.",
+    "Then check the product itself. If you simply change your mind, you will often pay the return postage."
+   ],
+   "list": [
+    "Tableware: compare the diameter in cm with a plate you own. Ask whether the glaze is meant for food, especially on old or decorative pieces.",
+    "Knives: check blade length, your country's import rules, and who may sign for the parcel.",
+    "Electrical goods: match the voltage and plug on the label to your home supply.",
+    "Food: read the ingredients and allergens, and check that your country lets the item in.",
+    "Toys: look for the age guidance and small parts. tenso does not send children's toys to the US.",
+    "Discs and games: confirm the region code and language. CDJapan will not take back a game because it does not fit your console."
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "name": "Japanese Taste",
+   "url": "https://int.japanesetaste.com/pages/shipping-and-delivery",
+   "best": "Most first-time buyers who want food, beauty, stationery and kitchen goods in one basket.",
+   "ships": "Its country list has 92 entries, with separate sites for the US, UK, Canada, Australia and others. International orders are duty unpaid by default, but duty may be collected at checkout for the US, UK and Canada. VAT is collected at checkout for EU orders up to 150 euros and UK orders up to 135 pounds.",
+   "check": "Use the site for your own country, and see whether duty is in the checkout total. Food cannot be returned unless it is faulty or damaged."
+  },
+  {
+   "name": "Musubi Kiln",
+   "url": "https://musubikiln.com/policies/shipping-policy",
+   "best": "Buyers of plates, teaware, donabe (clay cooking pots) and gifts who want duty settled early.",
+   "ships": "Ships to about 220 countries. Duties are included for the US, and duties and import taxes are in the checkout price for the UK, Canada and EU. Other countries pay on import. At the time of writing, UK shipping is 24 GBP, free from 185 GBP. US shipping is 39 USD under 130 USD, and free from 250 USD.",
+   "check": "Look at the shipping fee on a small order. If you change your mind, you have 10 days and pay postage both ways."
+  },
+  {
+   "name": "CDJapan",
+   "url": "https://www.cdjapan.co.jp/guide/help/",
+   "best": "Fans of Japanese music, anime, books, games and figures.",
+   "ships": "Its country menu has more than 200 entries. Cost depends on weight or box size, area and carrier. For the US, duty is prepaid with FedEx FICP and ECMS, but collected on delivery with DHL. For EU orders up to 150 euros, charges are prepaid with FedEx, DHL and ECMS, but paid on receipt with postal methods.",
+   "check": "Compare carriers in the cart calculator, including who collects the duty. Books, clothing and beauty items cannot be returned."
+  },
+  {
+   "name": "Japanese Chef's Knife",
+   "url": "https://japanesechefsknife.com/pages/shipping",
+   "best": "Cooks who want a wide choice of Japanese kitchen knives and whetstones.",
+   "ships": "At the time of writing, a flat 10 USD to the US, Canada, Australia and Asia, and 15 USD to Europe and other countries. US duties are prepaid. EU buyers may owe VAT or customs fees on delivery. It does not ship to Russia.",
+   "check": "Buyers in the UK, Canada and Australia should ask about duty first, as the shipping page does not explain it. Check your local blade rules too."
+  },
+  {
+   "name": "Buyee",
+   "url": "https://faq.buyee.jp/?lang=en",
+   "best": "Buyers of second-hand, auction or Japan-only items who need someone to purchase for them.",
+   "ships": "This is a proxy service. At the time of writing, the purchase fee is 500 yen per order. Postage inside Japan, international shipping and optional services are extra. US parcels are sent only with duty prepaid, and the duty is added at checkout.",
+   "check": "Use its estimate tool before you bid or order. The figure is only a guide, because the real fee depends on the packed weight and size."
+  },
+  {
+   "name": "tenso",
+   "url": "https://www.tenso.com/en/usage_fee",
+   "best": "Confident shoppers who can order from Japanese sites themselves and want to combine parcels.",
+   "ships": "This is a forwarding service. It lists about 80 destinations in Asia, Oceania, the Americas, Europe, the Middle East and Africa. You pay a handling fee by weight plus international shipping. At the time of writing, US parcels go only by DHL or ECMS, and Germany has no postal option.",
+   "check": "Read its notices before you buy. It advises US customers against buying food, tableware, cooking tools, cosmetics and watches. It cannot send items such as chocolate, coffee and notebooks to the EU. Parcels are held until your identity check is done."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can I combine orders from several Japanese shops?",
+   "a": "Yes, with a forwarder. At tenso, the parcels must arrive within 30 days, weigh under 30 kg (66 lb) in total and have a declared value under 200,000 yen. Wait until everything has arrived, because you cannot add parcels or cancel after you apply."
+  },
+  {
+   "q": "What happens if I refuse to pay the import duty?",
+   "a": "It can cost you more. Musubi Kiln counts refusal as a cancellation and takes return shipping and related charges from the refund. CDJapan warns that refused FedEx and DHL parcels can be confiscated with no refund. If the parcel is recovered, customs fees and return postage are deducted."
+  },
+  {
+   "q": "Can one shop sell its own stock and also act as a proxy?",
+   "a": "Yes, CDJapan does both. At the time of writing, its proxy handling fee is 1,200 yen per order plus 300 yen per item, or 5% of the price for items over 20,000 yen. It does not handle auction-style items."
+  }
+ ],
+ "sources": [
+  {
+   "name": "US Customs and Border Protection: E-Commerce FAQs",
+   "url": "https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs"
+  },
+  {
+   "name": "GOV.UK: Tax and customs for goods sent from abroad",
+   "url": "https://www.gov.uk/goods-sent-from-abroad/tax-and-duty"
+  },
+  {
+   "name": "European Commission: EUR 3 customs duty on low-value parcels",
+   "url": "https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en"
+  },
+  {
+   "name": "European Commission: EU Customs Reform",
+   "url": "https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en"
+  },
+  {
+   "name": "National Police Agency of Japan: Fake shopping sites",
+   "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/fake-shop.html"
+  }
+ ]
+}

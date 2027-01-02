@@ -31,3 +31,6 @@ footer{background:var(--ink);color:#fff;padding:40px clamp(16px,4vw,56px);font-s
 
 .jump{display:flex;flex-wrap:wrap;gap:12px 24px;margin:0}.jump a{color:inherit;font-weight:700;padding:10px 0}
 .new{display:grid;gap:6px;padding-left:1.1em}.new a{color:inherit;font-weight:700;display:inline-block;padding:8px 0}
+
+.shops{list-style:none!important;padding:0!important;max-width:none!important}.shops li{border-top:3px solid currentColor;padding:18px 0 10px;margin:0!important}.shops p{margin-bottom:8px!important}.shops .sh{display:inline-block;padding:10px 0;font-weight:800;color:inherit}
+.read ul:not(.new):not(.shops){padding-left:1.15em;max-width:62ch;margin:0 0 28px}.read li{margin-bottom:8px}.read h3{margin:22px 0 8px}.crumb a{color:inherit}.new li p{margin:0 0 10px}.read td{min-width:130px}
