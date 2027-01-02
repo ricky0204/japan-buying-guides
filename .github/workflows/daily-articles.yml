@@ -1,10 +1,8 @@
 name: daily-articles
 on:
   schedule:
-    - {cron: '17 21 * * *'}   # 06:17 JST
-    - {cron: '17 2 * * *'}    # 11:17 JST
-    - {cron: '17 7 * * *'}    # 16:17 JST
-    - {cron: '17 12 * * *'}   # 21:17 JST
+    # GitHub often delays or drops scheduled runs, so check often. The gate step stops at once when nothing is due.
+    - {cron: '23,53 * * * *'}
   workflow_dispatch:
     inputs:
       args: {description: 'daily.py options', default: ''}
@@ -18,11 +16,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
-      - name: Tools
-        run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk >/dev/null
-          pip install -q playwright
-          npm install -g -s @anthropic-ai/claude-code
       - name: Notes
         env: {OPS_KEY: '${{ secrets.OPS_KEY }}'}
         run: |
@@ -32,7 +25,20 @@ jobs:
           git config --global user.email 63500149+ricky0204@users.noreply.github.com
           GIT_SSH_COMMAND='ssh -i ~/.ssh/ops -o StrictHostKeyChecking=accept-new' git clone -q git@github.com:ricky0204/japan-guides-ops.git ~/japan-guides-ops
           git -C ~/japan-guides-ops config core.sshCommand 'ssh -i ~/.ssh/ops -o StrictHostKeyChecking=accept-new'
+      - name: Gate
+        id: gate
+        env: {ARGS: '${{ github.event.inputs.args }}'}
+        run: |
+          if [ -n "$ARGS" ]; then r='go by hand'; else r=$(python3 ~/japan-guides-ops/daily.py --gate); fi
+          echo "$r"; echo "due=${r%% *}" >> "$GITHUB_OUTPUT"
+      - name: Tools
+        if: steps.gate.outputs.due == 'go'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk >/dev/null
+          pip install -q playwright
+          npm install -g -s @anthropic-ai/claude-code
       - name: Write, check, publish
+        if: steps.gate.outputs.due == 'go'
         env:
           ARGS: ${{ github.event.inputs.args }}
           GUIDES_R: ${{ github.workspace }}/
