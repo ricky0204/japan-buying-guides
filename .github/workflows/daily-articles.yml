@@ -27,7 +27,7 @@ jobs:
           git -C ~/japan-guides-ops config core.sshCommand 'ssh -i ~/.ssh/ops -o StrictHostKeyChecking=accept-new'
       - name: Gate
         id: gate
-        env: {ARGS: '${{ github.event.inputs.args }}'}
+        env: {ARGS: '${{ github.event.inputs.args }}', GUIDES_R: '${{ github.workspace }}/'}
         run: |
           if [ -n "$ARGS" ]; then r='go by hand'; else r=$(python3 ~/japan-guides-ops/daily.py --gate); fi
           echo "$r"; echo "due=${r%% *}" >> "$GITHUB_OUTPUT"
