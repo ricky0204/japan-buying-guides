@@ -15,13 +15,14 @@ with C.ThreadPoolExecutor(8) as ex:
     for u,(s,_) in zip(sorted(imgs),ex.map(get,sorted(imgs))):
         if s!=200: bad.append(f'写真 {s} {u}')
     def shop(d):
-        o=[]
-        for u in d:
+        # 店に負荷をかけない：1店につき週12件まで順番に見て、断られたらその週はやめる
+        o=[]; L=list(d); w=int(time.time()//604800)*12%len(L); L=(L[w:]+L[:w])[:12]
+        for u in L:
             s,t=get(u)
-            if s in(403,429,503): o.append(('w',f'店が自動確認を拒否 {s} {u}'))
+            if s in(403,429,503): o.append(('w',f'店が自動確認を拒否 {s} {u}（残りは次回）')); break
             elif s!=200: o.append(('b',f'店のリンク {s} {u}'))
             elif re.search(r'There are no products listed|\b0 results found|No results found for',t): o.append(('b',f'商品が0件 {u}'))
-            time.sleep(3)
+            time.sleep(6)
         return o
     for o in ex.map(shop,shops.values()):
         for k,m in o: (bad if k=='b' else warn).append(m)
