@@ -1,0 +1,49 @@
+name: daily-articles
+on:
+  schedule:
+    - {cron: '17 21 * * *'}   # 06:17 JST
+    - {cron: '17 2 * * *'}    # 11:17 JST
+    - {cron: '17 7 * * *'}    # 16:17 JST
+    - {cron: '17 12 * * *'}   # 21:17 JST
+  workflow_dispatch:
+    inputs:
+      args: {description: 'daily.py options', default: ''}
+concurrency: {group: daily-articles, cancel-in-progress: false}
+permissions: {contents: write, pages: write}
+env: {TZ: Asia/Tokyo}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk >/dev/null
+          pip install -q playwright
+          npm install -g -s @anthropic-ai/claude-code
+      - name: Notes
+        env: {OPS_KEY: '${{ secrets.OPS_KEY }}'}
+        run: |
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$OPS_KEY" > ~/.ssh/ops && chmod 600 ~/.ssh/ops
+          git config --global user.name ricky0204
+          git config --global user.email 63500149+ricky0204@users.noreply.github.com
+          GIT_SSH_COMMAND='ssh -i ~/.ssh/ops -o StrictHostKeyChecking=accept-new' git clone -q git@github.com:ricky0204/japan-guides-ops.git ~/japan-guides-ops
+          git -C ~/japan-guides-ops config core.sshCommand 'ssh -i ~/.ssh/ops -o StrictHostKeyChecking=accept-new'
+      - name: Write, check, publish
+        env:
+          ARGS: ${{ github.event.inputs.args }}
+          GUIDES_R: ${{ github.workspace }}/
+          GH_TOKEN: ${{ github.token }}
+          GAS_KEY: ${{ secrets.GAS_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        # This log is public, so details go to the private notes only
+        run: |
+          cd ~/japan-guides-ops && mkdir -p log
+          f=log/$(date +%F).log; c=0
+          python3 daily.py $ARGS >> "$f" 2>&1 || c=$?
+          ls log | sort | head -n -30 | sed 's|^|log/|' | xargs -r rm -f
+          git add -A && git commit -qm "log" && (git pull -q --rebase; git push -q) || true
+          echo "exit $c"; exit $c
