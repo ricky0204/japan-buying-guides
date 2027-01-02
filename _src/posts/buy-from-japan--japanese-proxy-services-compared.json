@@ -1,0 +1,197 @@
+{
+ "site": "buy-from-japan",
+ "slug": "japanese-proxy-services-compared",
+ "date": "2027-01-02",
+ "title": "Best Japanese Proxy Service Compared: Who Suits Whom",
+ "desc": "Neokyo, Buyee, Remambo, ZenMarket and tenso compared: fees per order, free storage, consolidation, carriers and import duty, with a pick by buyer.",
+ "answer": "Choose Neokyo for four or more small second-hand listings, Remambo for a basket from one shop or slow collecting, and Buyee for one or two quick purchases. ZenMarket makes most sense at its lower-fee recommended stores, and tenso if the shop accepts your own card.",
+ "sections": [
+  {
+   "h": "Which service fits which buyer?",
+   "p": [
+    "There is no single winner, because the services count fees differently. A proxy buys the item for you, receives it in Japan and posts it abroad. A forwarder only gives you a Japanese address, so you pay the shop yourself.",
+    "Before using either, check whether the maker or a shop in your own country will sell to you directly. That avoids the proxy fee and a second parcel journey."
+   ],
+   "list": [
+    "Several small items from different Mercari or auction sellers: Neokyo.",
+    "Many items from one online shop: Remambo or Buyee, which charge per shop order.",
+    "Collecting over more than six weeks: Remambo, with up to 60 days of storage.",
+    "One or two items, posted soon: Buyee.",
+    "Shops on ZenMarket's recommended list: ZenMarket.",
+    "A shop that takes foreign cards but will not post abroad: tenso."
+   ]
+  },
+  {
+   "h": "Fees, storage and carriers side by side",
+   "p": [
+    "These figures were read on each service's own pages, unless a date is given. Buyee's fee details come from its beginner guide, dated March 2025, and its storage and carriers from its FAQ. Confirm the fee again before you pay, because it can change. ZenMarket, for example, raises its Mercari fee from 800 to 1,000 yen on 15 January 2027."
+   ],
+   "table": {
+    "head": [
+     "Service",
+     "Service fee",
+     "Joining parcels",
+     "Free storage",
+     "Carriers"
+    ],
+    "rows": [
+     [
+      "Neokyo",
+      "350 yen per item",
+      "Packing from 500 yen up to 2 kg, then 150 yen per extra kg",
+      "45 days",
+      "Japan Post, FedEx, UPS, DHL"
+     ],
+     [
+      "Remambo",
+      "500 yen per order",
+      "Free",
+      "Up to 60 days",
+      "Japan Post, FedEx, UPS, DHL"
+     ],
+     [
+      "Buyee",
+      "500 yen per order, plus an optional plan of 300 to 500 yen",
+      "Free",
+      "30 days",
+      "Japan Post, FedEx, UPS, DHL, ECMS, Buyee Air Delivery"
+     ],
+     [
+      "ZenMarket",
+      "300 yen per item at recommended stores, 500 yen at most others, 800 yen for auction bids and Mercari (Mercari 1,000 yen from 15 January 2027)",
+      "Free",
+      "60 days, then 50 yen per item per day",
+      "Japan Post, FedEx, UPS, DHL. ECMS for some countries"
+     ],
+     [
+      "tenso (forwarder)",
+      "From 50 yen, by weight. 600 yen at 1 kg",
+      "200 yen, plus 300 yen for each package after the first",
+      "60 days, but request joining within 30",
+      "Japan Post, DHL, ECMS"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "The cheapest fee depends on how many sellers you use",
+   "p": [
+    "At Remambo, any number of items bought together from one shop is one order. On Yahoo Auctions, Mercari, Rakuma and Amazon, each listing is its own order. This one rule changes the result.",
+    "Take five listings from five sellers, packed into one 2 kg parcel. Neokyo charges 5 x 350 yen plus 500 yen for packing, or 2,250 yen. Remambo and Buyee charge 2,500 yen before extras. Five ZenMarket auction bids at 800 yen come to 4,000 yen.",
+    "Now take five different items from one shop in a single order. Remambo and Buyee charge 500 yen. Neokyo's fee is per item, so it stays at 2,250 yen. ZenMarket also charges per different item, so five cost 1,500 to 2,500 yen.",
+    "For parcels up to 2 kg, Neokyo's basic fees become lower than Remambo's from the fourth listing. At 5 kg, its packing fee rises to 950 yen, so the change comes at the seventh.",
+    "Then add payment costs. Remambo lists 3.8% for cards and 3.7% plus 40 yen for PayPal. On a 30,000 yen payment, the card fee is about 1,140 yen, more than two service fees. Buyee's guide lists a payment fee of 0 yen."
+   ]
+  },
+  {
+   "h": "Storage limits decide how long you can collect",
+   "p": [
+    "Free joining only helps if every item arrives before the first one runs out of time. Work back from your oldest item, not your newest.",
+    "After 45 days, Neokyo bills 350, 700 or 1,400 yen per item per week, by size. A packed Neokyo parcel gets only 7 free days. Buyee charges by the day from day 31, with a limit of 90 days. Remambo may dispose of orders left beyond 60 days, without refunding the item or fees, although you can ask for an extension.",
+    "Choose your items carefully before you request packing. Remambo does not accept new items into a parcel it has already joined. Its fee page lists 1,000 to 4,000 yen, by weight, for changing the contents of a packed parcel. At tenso, wait until every package has arrived, as you cannot add more after you apply."
+   ]
+  },
+  {
+   "h": "Who handles import duty and tax?",
+   "p": [
+    "Import tax is never part of the service fee. Look for two terms. DDP means duty is paid before delivery. DDU means the carrier or customs asks you for it later."
+   ],
+   "list": [
+    "United States: the 800 dollar duty-free limit is suspended. Remambo prepays duty on Japan Post parcels up to 2,500 dollars, but its courier parcels are DDU. Neokyo includes duty and a broker fee in FedEx quotes, while its DHL parcels are DDU.",
+    "European Union: since 1 July 2026, parcels worth up to 150 euros carry a 3 euro duty for each type of item, by customs category. Neokyo can prepay VAT and duty by FedEx or DHL up to 147 euros. Its Japan Post parcels are charged on arrival.",
+    "Great Britain: goods worth 135 pounds or less have no customs duty, except excise goods such as alcohol and tobacco, and VAT is usually paid to the seller. Above that, import VAT is due and duty may apply. Northern Ireland has different rules.",
+    "Australia: Neokyo adds 10% GST at checkout on parcels declared at 1,000 Australian dollars or less."
+   ]
+  },
+  {
+   "h": "Work out the full cost and avoid fake sites",
+   "p": [
+    "Add seven lines before you order: item price, postage inside Japan, service fee, packing, payment fee, international postage and import tax. International postage is paid later, once the parcel can be weighed. Use the service's own calculator with a generous weight and box size.",
+    "Joining parcels can save postage, but it raises the declared value. Two parcels may be better if one would cross a tax limit.",
+    "Fake sites copy names and logos. Type the address yourself and check each letter. Use a card or PayPal, and leave if a site asks for a private bank transfer or offers a price far below other listings.",
+    "Check the prohibited list before you bid. Neokyo bans perfume and alcohol, limits lithium batteries by number and carrier, and bars knives on FedEx parcels to Europe. For electrical goods, check the voltage and plug on the label. At Remambo, purchases are final, but it may negotiate with the seller over damaged, missing or wrongly described goods. Its terms ask for claims within 7 days of delivery."
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "name": "Neokyo",
+   "url": "https://neokyo.com/en/fees",
+   "best": "Buyers joining four or more small items from different sellers. It covers Mercari, Rakuma, Rakuten, Amazon Japan, Suruga-ya and ZOZOTOWN, among others. Drawbacks: a packing fee on every parcel, and poor value for one item.",
+   "ships": "Proxy service. Ships outside Japan by Japan Post, FedEx, UPS or DHL. Duty is included in FedEx quotes to the US, and in FedEx or DHL quotes to the EU up to 147 euros.",
+   "check": "Check whether your chosen carrier is prepaid or charges duty on arrival in your country."
+  },
+  {
+   "name": "Remambo",
+   "url": "https://www.remambo.jp/help/ourcommission.html",
+   "best": "Large baskets from one shop, and collectors who need up to 60 days. Drawback: card and PayPal fees of nearly 4% add up on expensive items. New customers who join through a partner link, such as ours, get 1,000 yen off their first international parcel.",
+   "ships": "Proxy service. Ships to overseas addresses by EMS, airmail, small packet, sea mail, FedEx, DHL or UPS. Size and weight limits vary by country. US duty is prepaid on Japan Post parcels up to 2,500 dollars. Couriers bill the recipient.",
+   "check": "Add the payment fee to your total, as it applies to the whole amount paid."
+  },
+  {
+   "name": "Buyee",
+   "url": "https://media.buyee.jp/pr/buyee_beginner/en/",
+   "best": "One or two purchases from Mercari, Rakuma, Rakuten, PayPay Flea Market or JDirectItems, posted soon. Drawbacks: only 30 days of free storage, and optional plans can double the fee.",
+   "ships": "Proxy service. Ships to over 120 countries. Its FAQ lists Japan Post, FedEx, DHL, UPS, ECMS and Buyee Air Delivery. An undated FAQ says US parcels go by ECMS or Buyee Air Delivery, as Japan Post is suspended. Where local customs requires it, the recipient must complete clearance.",
+   "check": "See which protection plan is selected, and read the current notice on duty for your country."
+  },
+  {
+   "name": "ZenMarket",
+   "url": "https://zenmarket.jp/en/fees.aspx",
+   "best": "Shoppers using its recommended stores, where the fee is 300 yen per item. Joining parcels is included. Drawbacks: 800 yen for each auction bid or Mercari item, rising to 1,000 yen for Mercari on 15 January 2027, plus a fee for adding funds.",
+   "ships": "Proxy service. Ships by Japan Post, FedEx, UPS or DHL, and by ECMS to some countries. It collects VAT or GST in advance for some destinations, including the UK up to 135 pounds and Australia up to 1,000 Australian dollars. Prepaid duty appears at the shipping payment step when it is available.",
+   "check": "Use its shipping fee simulator to see whether prepaid duty is offered for your country."
+  },
+  {
+   "name": "tenso",
+   "url": "https://www.tenso.com/en/usage_fee",
+   "best": "People who can pay a Japanese shop themselves and only need a Japanese address. Drawbacks: you deal with the shop yourself, and joining parcels costs extra.",
+   "ships": "Forwarding service. Sends parcels by Japan Post, DHL or ECMS, depending on destination. GST is added for Australia, New Zealand and Singapore, and SST for Malaysia.",
+   "check": "Make sure the shop accepts your card and allows delivery to a forwarding address."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can I use two proxy services at once?",
+   "a": "Yes, but items held by different services cannot normally share one parcel. You would pay international postage twice. Split your shopping only if the fee saving is larger than the second postage charge."
+  },
+  {
+   "q": "Can I join parcels worth more than 200,000 yen?",
+   "a": "Not with tenso. Its joining service needs a total declared value under 200,000 yen and an estimated weight under 30 kg. It also charges 2,800 yen for customs clearance on Japan Post parcels declared above 200,000 yen."
+  },
+  {
+   "q": "Does a proxy check that my item is genuine or working?",
+   "a": "Do not assume so. Remambo sells contents checking as a 500 yen option, and Buyee lists a 300 yen inspection plan. Read what each check covers, as a basic check is not proof that an item is genuine."
+  },
+  {
+   "q": "Can I cancel a winning auction bid?",
+   "a": "Do not count on it. Remambo's help page says placed bids and won auctions cannot be cancelled. Its terms allow rare exceptions, but only with the seller's consent and a fee. Check the seller's photos, measurements and item condition before you bid."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Neokyo: shipping methods, duties and taxes",
+   "url": "https://neokyo.com/en/shipping"
+  },
+  {
+   "name": "Remambo: US customs duties on parcels from Japan",
+   "url": "https://www.remambo.jp/articles/us-customs-duties-on-parcels-from-japan"
+  },
+  {
+   "name": "ZenMarket: fees",
+   "url": "https://zenmarket.jp/en/fees.aspx"
+  },
+  {
+   "name": "European Commission: 3 euro customs duty on low-value parcels",
+   "url": "https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en"
+  },
+  {
+   "name": "GOV.UK: tax and duty on goods sent from abroad",
+   "url": "https://www.gov.uk/goods-sent-from-abroad/tax-and-duty"
+  },
+  {
+   "name": "ZenMarket: shipping and customs duties",
+   "url": "https://zenmarket.jp/en/shipping.aspx"
+  }
+ ]
+}
